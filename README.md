@@ -12,7 +12,7 @@ Download `bus-line-simulator.html` and open it in a web browser. There is nothin
 
 On-demand vehicles follow Census street centerlines. One-way streets, turn restrictions and traffic are not included. Service designs are scaled from the B63 case study, not taken from agency schedules.
 
-The web version repairs several problems found in the MATLAB code, so its flexible-route and on-demand results differ from the MATLAB code and the published tables. The repairs are listed under "How it works" on the page, and a setting turns most of them off. The MATLAB files here are unchanged.
+The web version repairs several problems found in the MATLAB code, so its flexible-route and on-demand results differ from the MATLAB code and the published tables. The repairs are listed under "How it works" on the page, and a setting turns most of them off. The MATLAB code in the `matlab` folder is unchanged.
 
 ## Citation
 Yoon, G., Chow, J. Y. J., & Rath, S. (2022). A simulation sandbox to compare fixed-route, semi-flexible transit, and on-demand microtransit system designs. *KSCE Journal of Civil Engineering*, 26(7), 3043-3062. https://doi.org/10.1007/s12205-022-0995-3
@@ -21,6 +21,8 @@ Yoon, G., Chow, J. Y. J., & Rath, S. (2022). A simulation sandbox to compare fix
 NYU Non-Commercial Research License. See [LICENSE.md](LICENSE.md). Leaflet, included in the web version, has its own license: see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 ## MATLAB version
+The MATLAB code and sample datasets are in the [`matlab`](matlab) folder. Keep them together in one folder and run `Main.m` from there.
+
 Theses are codes for the simulation of fixed route, flexible route, and door-to-door service. Some parameters are originated from MTA B63 Bus route, connecting Cobble Hill and Bay Ridge, as an example.
 ## [Description of files]
 ### == MAIN CODES ==
