@@ -1,4 +1,26 @@
 # FTA_TransitSystems
+
+This repository has two versions of a simulator that compares fixed-route, flexible-route and on-demand (door-to-door) transit: the original MATLAB code, and a web version that runs on US bus lines.
+
+## Web version: bus-line-simulator.html
+Download `bus-line-simulator.html` and open it in a web browser. There is nothing to install. An internet connection is needed to look up lines; the B63 example is built in.
+
+- **Pick a bus line** by city or ZIP code. The route alignment comes from the US DOT National Transit Map, so only agencies in that database appear.
+- **Set the coverage area** on each side of the line (half a mile to start). Riders are drawn from the 2020 population of the census tracts in that area.
+- **Watch and compare** the three services with the same riders on an animated map, with walking, waiting and riding times, riders turned away, fleet size and vehicle miles.
+- **Adjust the design:** headways, coverage, demand, waiting and walking time premiums, stop and checkpoint spacing, slack time, fleet size and vehicle capacity.
+
+On-demand vehicles follow Census street centerlines. One-way streets, turn restrictions and traffic are not included. Service designs are scaled from the B63 case study, not taken from agency schedules.
+
+The web version repairs several problems found in the MATLAB code, so its flexible-route and on-demand results differ from the MATLAB code and the published tables. The repairs are listed under "How it works" on the page, and a setting turns most of them off. The MATLAB files here are unchanged.
+
+## Citation
+Yoon, G., Chow, J. Y. J., & Rath, S. (2022). A simulation sandbox to compare fixed-route, semi-flexible transit, and on-demand microtransit system designs. *KSCE Journal of Civil Engineering*, 26(7), 3043-3062. https://doi.org/10.1007/s12205-022-0995-3
+
+## License
+NYU Non-Commercial Research License. See [LICENSE.md](LICENSE.md). Leaflet, included in the web version, has its own license: see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+
+## MATLAB version
 Theses are codes for the simulation of fixed route, flexible route, and door-to-door service. Some parameters are originated from MTA B63 Bus route, connecting Cobble Hill and Bay Ridge, as an example.
 ## [Description of files]
 ### == MAIN CODES ==
