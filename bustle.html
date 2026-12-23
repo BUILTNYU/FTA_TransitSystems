@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bus line redesign simulator</title>
+<title>BUSTLE: BUs Service Type Line Evaluator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>/* required styles */
 
@@ -671,7 +671,7 @@ body{margin:0;background:var(--land);color:var(--ink);font:16px/1.45 Overpass,"S
 button,input,select{font:inherit;color:inherit}
 h1{font-size:25px;line-height:1.1;font-weight:800;margin:0 0 6px}
 h2{font-size:17px;font-weight:800;margin:0 0 10px}
-p{margin:0 0 10px}.soft{color:var(--soft);font-size:14px}
+.full{font-weight:600;margin:0 0 8px}p{margin:0 0 10px}.soft{color:var(--soft);font-size:14px}
 a{color:#0b5394}
 :focus-visible{outline:3px solid #f2b705;outline-offset:2px}
 .app{display:grid;grid-template-columns:360px minmax(0,1fr);min-height:100vh}
@@ -725,7 +725,7 @@ td.on{background:#fff;font-weight:600}
 </style></head><body>
 <div class="app">
 <aside class="side">
- <header><h1>Bus line redesign simulator</h1><p class="soft">Pick a US bus line and see the same riders served by a fixed route, a flexible route or on-demand vehicles.</p></header>
+ <header><h1>BUSTLE</h1><p class="full">BUs Service Type Line Evaluator</p><p class="soft">Pick a US bus line and see the same riders served by a fixed route, a flexible route or on-demand vehicles.</p></header>
  <section><h2>Find a bus line</h2>
   <form id="find"><label>City, neighborhood or ZIP code<input id="where" autocomplete="off" placeholder="Ithaca, NY"></label>
   <label>Line number or name (optional)<input id="what" autocomplete="off" placeholder="30"></label>
@@ -761,7 +761,7 @@ td.on{background:#fff;font-weight:600}
   <div class="bars" id="bars"></div><div class="scroll"><table id="tab"></table></div>
   <p class="soft" style="margin-top:12px">Averages cover riders who finished their trip before the simulation ended.</p>
   <details class="notes" open><summary>How it works</summary>
-  <ul><li>This is a web version of the BUILT Lab MATLAB simulator, <a href="https://github.com/BUILTNYU/FTA_TransitSystems">FTA_TransitSystems</a>, described in: Yoon, G., Chow, J. Y. J., &amp; Rath, S. (2022). A simulation sandbox to compare fixed-route, semi-flexible transit, and on-demand microtransit system designs. <i>KSCE Journal of Civil Engineering</i>, 26(7), 3043–3062. <a href="https://doi.org/10.1007/s12205-022-0995-3">doi.org/10.1007/s12205-022-0995-3</a> (<a href="https://arxiv.org/abs/2109.14138">free version on arXiv</a>). All three services get the same riders at the same times.</li>
+  <ul><li>BUSTLE is a web version of the BUILT Lab MATLAB simulator, <a href="https://github.com/BUILTNYU/FTA_TransitSystems">FTA_TransitSystems</a>, described in: Yoon, G., Chow, J. Y. J., &amp; Rath, S. (2022). A simulation sandbox to compare fixed-route, semi-flexible transit, and on-demand microtransit system designs. <i>KSCE Journal of Civil Engineering</i>, 26(7), 3043–3062. <a href="https://doi.org/10.1007/s12205-022-0995-3">doi.org/10.1007/s12205-022-0995-3</a> (<a href="https://arxiv.org/abs/2109.14138">free version on arXiv</a>). All three services get the same riders at the same times.</li>
   <li>The original rectangle becomes the coverage area: the parts of nearby census tracts within the distance you set, half a mile on each side to start. Trips start and end at random points on land there, weighted by 2020 residents. Places across a wide stretch of water from the line are left out. Jobs, schools and actual ridership are not included.</li>
   <li><b>Fixed route:</b> riders walk to evenly spaced stops on the real alignment and pick the bus that gets them the shortest wait. As in the paper, buses stop at every stop even when nobody is there. Under More settings you can let them pass empty stops: the timetable is then shortened to the number of stops a bus is likely to make, and early buses wait to stay on schedule.</li>
   <li><b>Flexible route:</b> buses keep a timetable at checkpoints and use slack time to leave the line for riders who are too far from one. For each rider the simulator weighs a detour to the door against the rider walking to a point the bus already passes, and picks whichever adds the least total time for everyone. Riders who are turned away walk toward a checkpoint and ask again for up to 15 minutes.</li>
