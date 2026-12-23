@@ -3,6 +3,8 @@
 This repository has two versions of a simulator that compares fixed-route, flexible-route and on-demand (door-to-door) transit: BUSTLE, a web version that runs on US bus lines, and the original MATLAB code (FTA_TransitSystems).
 
 ## BUSTLE (web version)
+![BUSTLE comparing fixed-route, flexible-route and on-demand service on Seattle route 7 and the Blueline in Bozeman, then raising demand in Bozeman](bustle-demo.gif)
+
 Download `bustle.html` and open it in a web browser. There is nothing to install. An internet connection is needed to look up lines; the B63 example is built in.
 
 - **Pick a bus line** by city or ZIP code. The route alignment comes from the US DOT National Transit Map, so only agencies in that database appear.
